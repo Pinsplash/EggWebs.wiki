@@ -5,7 +5,7 @@
   * When Pokemon are sent to a new game via Pokemon Home, they are given a new moveset, so if the target game is Generation 8+, there is no reason to use other games, and so the option won't appear.
   * **All Applicable Games**: Selects all games that can trade/transfer to the target game.
   * **Only Target Game**: Selects only the target game.
-* **Target Species**: The species you want the moves to go on.
+* **Target Species**: The species you want the moves to go on. Must be the lowest member of the evolution line. If that's a baby Pokemon, use any species it evolves into.
 * **Target Form**: If the species has multiple forms in the target game, specify which form you want. If nothing is entered, it will use a default form. If the form is not valid, you will be told so.
 * **No Moves**: Ignores who can learn a move or not and simply searches through egg groups. Use this for passing down things other than moves, like natures. Use with "Comma-separated list of Pokemon who are allowed to be the top-level ancestor". If this is checked, the options "Check the boxes for each method of learning a move that you don't want parents to use" and "Max Level" will disappear because they have no relevance.
 * **Check the boxes for each method of learning a move that you don't want parents to use**: Self-explanatory.
